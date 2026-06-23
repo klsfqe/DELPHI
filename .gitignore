@@ -1,0 +1,29 @@
+# Delphi / RAD Studio build artifacts
+__history/
+__recovery/
+*.local
+*.identcache
+*.projdata
+*.tvsconfig
+*.dsk
+*.~*
+*.stat
+
+# Compiler output
+*.dcu
+*.dcp
+*.bpl
+*.exe
+*.dll
+*.o
+*.obj
+*.map
+*.drc
+*.rsm
+
+# Output / build folders
+Win32/
+Win64/
+Debug/
+Release/
+*/$(Platform)/
